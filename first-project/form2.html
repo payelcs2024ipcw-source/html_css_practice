@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2</title>
+</head>
+<body>
+    
+    <form>
+
+        <h1>Complex Form</h1>
+        <br>
+        <br>
+
+        <fieldset>
+            <legend>Personal information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email">
+
+            <label for="phn">Phone:</label>
+            <input type="tel" id="phn">
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" name="datepicker" id="dob">
+
+            <p>Gender:</p>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male">
+
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female">
+
+            <br>
+            <br>
+
+            <label for="country">Country:</label>
+            <select id="country">
+                <option value="United States">United States</option>
+                <option value="India">India</option>
+                <option value="China">China</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Address Street</legend>
+            <label for="city">City</label>
+            <input type="text" id="city">
+
+            <label for="state">State</label>
+            <input type="text" id="state">
+
+            <label for="zipcode">Zip Code</label>
+            <input type="number" id="zipcode">
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Information</legend>
+            <label for="comments">Comments</label>
+            <textarea id="commnets" col="20" row="20"></textarea>
+
+            <label for="checkbox">I agree to the terms of services</label>
+            <input type="checkbox" id="checkbox">
+        </fieldset>
+
+        <button>Submit</button>
+    </form>
+
+</body>
+</html>

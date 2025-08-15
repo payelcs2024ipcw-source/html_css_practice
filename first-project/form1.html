@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 1</title>
+    <link rel="stylesheet" href="form1.css">
+</head>
+<body bgcolor= "yellow">
+    
+    <form>
+    <fieldset>
+        <legend>HTML</legend>
+    <h1>Event Registration</h1>
+
+    <br/>
+    <br/>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name">
+
+    <br/>
+    <br/>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email">
+
+    <br/>
+    <br/>
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone">
+
+    <br/>
+    <br/>
+
+    <label for="resume">Resume:</label>
+    <input type="file" id="resume">
+
+    <label for="occupation">Occupation:</label>
+    <select name="occupation" id="occupation">
+        <option value="other">Other</option>
+        <option value="teacher">Teacher</option>
+        <option value="sportsperson">Sports person</option>
+        <option value="doctor">Doctor</option>
+        <option value="engineer">Engineer</option>
+    </select>
+
+    <br/>
+    <br/>
+
+    <label for="exp">Experience (years):</label>
+    <input type="number" id="exp" min="0" max="50">
+
+    <br/>
+    <br/>
+
+    <h3>Topics Of Interest:</h3>
+    <label for="interest1">Html</label>
+    <input type="checkbox" name="checkbox" id="interest1">
+    <label for="interest2">CSS</label>
+    <input type="checkbox" name="checkbox" id="interest2">
+    <label for="interest3">Js</label>
+    <input type="checkbox" name="checkbox" id="interest3">
+
+    <br/>
+    <br/>
+
+    <p>Availability:</p>
+    <label for="fulltime">Full-Time</label>
+    <input type="radio" name="radio" id="fulltime">
+    <label for="parttime">Part-Time</label>
+    <input type="radio" name="radio" id="parttime">
+
+    <br/>
+    <br/>
+
+    <label for="comment">Comments:</label>
+    <br/>
+    <textarea cols="20" rows="10" id="comment"></textarea>
+
+    <button>Register</button>
+    </fieldset>
+    </form>
+
+</body>
+</html>

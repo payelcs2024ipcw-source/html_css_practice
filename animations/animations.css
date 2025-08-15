@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: bisque;
+    width: 100vw;
+    height: 100vh;
+    border: 10px solid black;
+}
+
+.box1{ 
+    background-color: rgb(210, 196, 255);
+    border: 3px solid green;
+    border-radius: 10px;
+    width: 350px;
+    height: 80px;
+    margin: 10px;
+    position: relative;
+    animation-name: rightmovement;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    animation-direction: alternate;  
+    animation-fill-mode: none;
+    animation-play-state: running;
+ }
+
+ @keyframes rightmovement {
+    from{
+        top: 0px;
+        left: 0px;
+    }
+
+    to{
+       top: 0px;
+       left: 1200px;  
+    }
+ }
+
+ .box2{ 
+    background-color: rgb(210, 196, 255);
+    border: 3px solid green;
+    border-radius: 10px;
+    width: 350px;
+    height: 80px;
+    margin: 10px;
+    position: relative;
+
+    /* shorthand notation */
+    animation: 2s linear 1s infinite alternate none running leftmovement;
+ }
+
+ @keyframes leftmovement{
+    from{
+        top: 900px;
+        left: 1350px;
+    }
+
+    to{
+        top: 900px;
+        left: 0;
+    }
+ }
+
+ .circle{
+    background-color: chocolate;
+    border: 3px solid green;
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    position: relative;
+    top: 300px;
+    left: 1200px;
+    animation: 5s ease-in-out 0s infinite alternate none running circlemovement;
+ }
+
+ @keyframes circlemovement {
+    0%{
+        top: 1%;
+        left: 5%;
+    }
+    30%{
+        top: 5%;
+        left: 90%;
+    }
+    60%{
+        top: 60%;
+        left: 10%;
+    }
+    100%{
+        top: 60%;
+        left: 90%;
+    }
+ }
